@@ -1,0 +1,224 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:32.10,0:02:35.02,Default,,0,0,0,,You're gonna use your daemon's power?
+Dialogue: 0,0:02:35.69,0:02:39.02,Default,,0,0,0,,Yes. I'll send Hupy's scales\Nthrough the air vent.
+Dialogue: 0,0:02:39.85,0:02:41.60,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:02:50.90,0:02:53.78,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:02:54.27,0:02:55.27,Default,,0,0,0,,Let's do this!
+Dialogue: 0,0:02:57.31,0:02:58.73,Default,,0,0,0,,Is it safe to open?
+Dialogue: 0,0:03:13.40,0:03:14.53,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:03:15.23,0:03:19.40,Default,,0,0,0,,It seems she tried to break out\Nwith objects she'd stored.
+Dialogue: 0,0:03:22.40,0:03:23.90,Default,,0,0,0,,This is so exciting!
+Dialogue: 0,0:03:23.98,0:03:27.56,Default,,0,0,0,,What exactly is going on\Ninside that body of yours?
+Dialogue: 0,0:03:38.31,0:03:42.06,Default,,0,0,0,,{\i1}Fellow citizens, did you know{\i0}\N{\i1}that since the daemon disaster…{\i0}
+Dialogue: 0,0:03:42.15,0:03:45.23,Default,,0,0,0,,Kento!
+Dialogue: 0,0:03:47.23,0:03:48.77,Default,,0,0,0,,Wait up, Kento!
+Dialogue: 0,0:03:51.35,0:03:54.27,Default,,0,0,0,,You must be hungry.\NHow about we go eat something?
+Dialogue: 0,0:03:54.77,0:03:57.77,Default,,0,0,0,,{\i1}Takoyaki {\i0}or {\i1}okonomiyaki{\i0}?\NWhat would you like?
+Dialogue: 0,0:03:59.44,0:04:00.44,Default,,0,0,0,,Ms. Kaede.
+Dialogue: 0,0:04:01.06,0:04:04.56,Default,,0,0,0,,I have to get Anna back\Nbefore it's too late.
+Dialogue: 0,0:04:05.94,0:04:07.98,Default,,0,0,0,,Wait! Where are you going?
+Dialogue: 0,0:04:14.48,0:04:17.94,Default,,0,0,0,,{\an8}{\i1}Fellow citizens, did you know{\i0}\N{\i1}that since the daemon disaster,{\i0}
+Dialogue: 0,0:04:18.02,0:04:22.02,Default,,0,0,0,,{\an8}{\i1}the zones habitable by humans{\i0}\N{\i1}have been shrinking daily?{\i0}
+Dialogue: 0,0:04:22.60,0:04:25.68,Default,,0,0,0,,{\i1}But rest assured,{\i0}\N{\i1}we at the Peace Organization{\i0}
+Dialogue: 0,0:04:25.77,0:04:30.94,Default,,0,0,0,,{\i1}are working day and night{\i0}\N{\i1}to secure a bright future for everyone.{\i0}
+Dialogue: 0,0:04:32.90,0:04:34.44,Default,,0,0,0,,That's where I gotta go!
+Dialogue: 0,0:04:35.15,0:04:38.90,Default,,0,0,0,,I know Anna is cute,\Nbut they've got some nerve taking her!
+Dialogue: 0,0:05:14.85,0:05:15.77,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:20.06,0:05:22.64,Default,,0,0,0,,Whoa. That is {\i1}seriously {\i0}scary.
+Dialogue: 0,0:05:23.90,0:05:25.73,Default,,0,0,0,,She's one of our test subjects.
+Dialogue: 0,0:05:25.81,0:05:28.85,Default,,0,0,0,,I peeled off her scalp to study it.
+Dialogue: 0,0:05:29.44,0:05:30.57,Default,,0,0,0,,Why'd ya do that?
+Dialogue: 0,0:05:31.85,0:05:35.27,Default,,0,0,0,,She secretes a body fluid\Nthat makes hair more luxurious.
+Dialogue: 0,0:05:35.81,0:05:40.85,Default,,0,0,0,,The hair growth formula we developed\Nbased on it was a big hit.
+Dialogue: 0,0:05:42.15,0:05:46.48,Default,,0,0,0,,And that same fluid\Nis also used as a hair dye.
+Dialogue: 0,0:05:46.56,0:05:48.02,Default,,0,0,0,,Gross!
+Dialogue: 0,0:05:55.48,0:05:58.36,Default,,0,0,0,,Hey, have you seen Chief Ogi?
+Dialogue: 0,0:05:58.90,0:06:02.86,Default,,0,0,0,,He's at the research facility.\NIt seems a rare test subject arrived.
+Dialogue: 0,0:06:03.35,0:06:06.89,Default,,0,0,0,,Here's tomorrow's visitor list.\NHe told me to give it to you.
+Dialogue: 0,0:06:09.23,0:06:10.77,Default,,0,0,0,,No way!
+Dialogue: 0,0:06:10.85,0:06:13.73,Default,,0,0,0,,Tomorrow's visitors are\Nfrom my old school?!
+Dialogue: 0,0:06:18.19,0:06:20.73,Default,,0,0,0,,Oh my. Kaede!
+Dialogue: 0,0:06:22.02,0:06:25.44,Default,,0,0,0,,{\i1}The gods are infinite{\i0}\N{\i1}and shall never forsake us.{\i0}
+Dialogue: 0,0:06:26.44,0:06:30.52,Default,,0,0,0,,{\i1}Let's exterminate all daemons{\i0}\N{\i1}and restore Earth to her former glory!{\i0}
+Dialogue: 0,0:06:31.02,0:06:33.52,Default,,0,0,0,,{\i1}Daemons are foul creatures!{\i0}
+Dialogue: 0,0:06:36.27,0:06:39.60,Default,,0,0,0,,{\i1}The gods are infinite{\i0}\N{\i1}and shall never forsake us.{\i0}
+Dialogue: 0,0:06:40.23,0:06:43.65,Default,,0,0,0,,{\i1}Let's exterminate all daemons{\i0}\N{\i1}and restore Earth to her former glory!{\i0}
+Dialogue: 0,0:06:47.94,0:06:48.94,Default,,0,0,0,,Ichinose.
+Dialogue: 0,0:06:49.65,0:06:50.65,Default,,0,0,0,,Ichinose!
+Dialogue: 0,0:06:50.73,0:06:52.90,Default,,0,0,0,,Wow, it's been ages!
+Dialogue: 0,0:06:52.98,0:06:55.48,Default,,0,0,0,,You're back in Osaka now!
+Dialogue: 0,0:06:57.35,0:06:58.48,Default,,0,0,0,,Igisu.
+Dialogue: 0,0:06:58.56,0:06:59.60,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:06:59.69,0:07:00.82,Default,,0,0,0,,And this is…
+Dialogue: 0,0:07:00.90,0:07:02.32,Default,,0,0,0,,This is Kento.
+Dialogue: 0,0:07:02.40,0:07:04.32,Default,,0,0,0,,This is Ichinose.
+Dialogue: 0,0:07:04.40,0:07:08.15,Default,,0,0,0,,She was my junior in middle school\Nand now works at the Peace Organization.
+Dialogue: 0,0:07:08.23,0:07:09.61,Default,,0,0,0,,The Peace Organization?!
+Dialogue: 0,0:07:10.40,0:07:12.94,Default,,0,0,0,,Huh? What's with that reaction?
+Dialogue: 0,0:07:13.02,0:07:14.60,Default,,0,0,0,,Well, it's a long story.
+Dialogue: 0,0:07:15.15,0:07:17.28,Default,,0,0,0,,I'll fill you in at your place.
+Dialogue: 0,0:07:36.31,0:07:41.94,Default,,0,0,0,,Kento, I know you're worried about Anna,\Nbut you have to eat something.
+Dialogue: 0,0:07:42.65,0:07:45.69,Default,,0,0,0,,Kaede was my senior in the archery club.
+Dialogue: 0,0:07:46.19,0:07:50.57,Default,,0,0,0,,I often made {\i1}nabe {\i0}like this\Nfor everyone after practice.
+Dialogue: 0,0:07:56.10,0:07:57.48,Default,,0,0,0,,That's hot.
+Dialogue: 0,0:07:58.31,0:07:59.60,Default,,0,0,0,,It's so good.
+Dialogue: 0,0:08:00.10,0:08:02.27,Default,,0,0,0,,Wish I could share it with Anna.
+Dialogue: 0,0:08:04.94,0:08:07.82,Default,,0,0,0,,So he wants to save\Nthe little one, Anna, right?
+Dialogue: 0,0:08:07.90,0:08:09.53,Default,,0,0,0,,She was most likely taken
+Dialogue: 0,0:08:09.60,0:08:12.14,Default,,0,0,0,,to the Peace Organization\NResearch Facility.
+Dialogue: 0,0:08:12.65,0:08:14.48,Default,,0,0,0,,I'm hoping you can help us.
+Dialogue: 0,0:08:15.44,0:08:17.98,Default,,0,0,0,,Please! We need your help!
+Dialogue: 0,0:08:18.06,0:08:20.89,Default,,0,0,0,,I'm really worried about Anna!
+Dialogue: 0,0:08:21.60,0:08:22.60,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:08:23.10,0:08:25.73,Default,,0,0,0,,Are you trying to comfort me, Igisu?
+Dialogue: 0,0:08:25.81,0:08:28.64,Default,,0,0,0,,- Igigi.\N- You're so nice to me.
+Dialogue: 0,0:08:31.44,0:08:34.90,Default,,0,0,0,,Weird kid. It's like\Nhe understands daemons' feelings.
+Dialogue: 0,0:08:36.19,0:08:40.65,Default,,0,0,0,,Hey, why don't you just ask\Nthe chairman for a favor?
+Dialogue: 0,0:08:41.15,0:08:42.36,Default,,0,0,0,,The chairman?
+Dialogue: 0,0:08:43.69,0:08:47.82,Default,,0,0,0,,The Peace Organization\Nwas established by my grandfather.
+Dialogue: 0,0:08:49.40,0:08:50.86,Default,,0,0,0,,What?!
+Dialogue: 0,0:08:51.60,0:08:54.02,Default,,0,0,0,,But I doubt Anna would be freed
+Dialogue: 0,0:08:54.60,0:08:56.35,Default,,0,0,0,,even if I asked.
+Dialogue: 0,0:09:07.44,0:09:09.52,Default,,0,0,0,,Why are you helping him?
+Dialogue: 0,0:09:12.81,0:09:15.14,Default,,0,0,0,,Humans and daemons coexisting.
+Dialogue: 0,0:09:15.85,0:09:19.93,Default,,0,0,0,,I feel like it might be possible\Nwhen I see Kento and Anna.
+Dialogue: 0,0:09:21.81,0:09:23.10,Default,,0,0,0,,Coexistence?
+Dialogue: 0,0:09:23.85,0:09:27.31,Default,,0,0,0,,Wasn't that why you became a daemon user?
+Dialogue: 0,0:09:28.06,0:09:29.06,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:09:29.56,0:09:31.48,Default,,0,0,0,,But I'm worried.
+Dialogue: 0,0:09:33.65,0:09:36.78,Default,,0,0,0,,If they keep Anna\Nand Kento separated like this,
+Dialogue: 0,0:09:38.60,0:09:41.35,Default,,0,0,0,,the entire city of Osaka might disappear.
+Dialogue: 0,0:09:44.73,0:09:46.19,Default,,0,0,0,,Ichinose, please.
+Dialogue: 0,0:09:46.27,0:09:47.40,Default,,0,0,0,,Help us.
+Dialogue: 0,0:09:47.48,0:09:49.27,Default,,0,0,0,,Wait, wait, wait...
+Dialogue: 0,0:09:52.73,0:09:54.11,Default,,0,0,0,,I know!
+Dialogue: 0,0:09:54.60,0:09:57.23,Default,,0,0,0,,There {\i1}is {\i0}one way to save Anna.
+Dialogue: 0,0:10:08.48,0:10:09.40,Default,,0,0,0,,Anna?
+Dialogue: 0,0:10:13.40,0:10:14.48,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:15.94,0:10:16.82,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:20.48,0:10:21.73,Default,,0,0,0,,Okay, do it.
+Dialogue: 0,0:10:25.23,0:10:26.23,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:28.73,0:10:29.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:34.06,0:10:35.69,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:39.02,0:10:39.94,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:41.60,0:10:43.68,Default,,0,0,0,,It disappeared! Did she store it?
+Dialogue: 0,0:10:44.19,0:10:47.23,Default,,0,0,0,,I think so.\NIt doesn't look like she tore it off.
+Dialogue: 0,0:10:48.02,0:10:51.23,Default,,0,0,0,,She disassembled it by storing\Nthe screws and other parts.
+Dialogue: 0,0:10:51.85,0:10:55.31,Default,,0,0,0,,Let's run the next test.\NCan't wait to see what happens!
+Dialogue: 0,0:11:04.19,0:11:05.02,Default,,0,0,0,,Anna?
+Dialogue: 0,0:11:09.52,0:11:12.60,Default,,0,0,0,,Ito, how old are you now?
+Dialogue: 0,0:11:13.10,0:11:14.10,Default,,0,0,0,,I'm 27.
+Dialogue: 0,0:11:14.94,0:11:16.02,Default,,0,0,0,,I see.
+Dialogue: 0,0:11:16.73,0:11:21.15,Default,,0,0,0,,That's how old my daughter was\Nwhen she vanished along with Seori Island.
+Dialogue: 0,0:11:22.85,0:11:26.14,Default,,0,0,0,,Have we learned anything\Nabout the captured daemon?
+Dialogue: 0,0:11:26.23,0:11:30.31,Default,,0,0,0,,The research team\Nis collecting data as we speak.
+Dialogue: 0,0:11:31.10,0:11:33.48,Default,,0,0,0,,But there is one concern.
+Dialogue: 0,0:11:33.98,0:11:34.94,Default,,0,0,0,,Go on.
+Dialogue: 0,0:11:35.65,0:11:40.36,Default,,0,0,0,,The boy wasn't\Nthe only one with the daemon.
+Dialogue: 0,0:11:45.23,0:11:46.23,Default,,0,0,0,,Kaede?
+Dialogue: 0,0:12:00.81,0:12:03.52,Default,,0,0,0,,- Igigi.\N- Would you keep it down?
+Dialogue: 0,0:12:04.23,0:12:09.02,Default,,0,0,0,,This was the only way\NI could think of to get you in.
+Dialogue: 0,0:12:09.10,0:12:10.18,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:12:20.27,0:12:22.44,Default,,0,0,0,,Oh no. What am I going to do?
+Dialogue: 0,0:12:58.73,0:13:00.86,Default,,0,0,0,,Looks like Lab D is up and running.
+Dialogue: 0,0:13:00.94,0:13:05.44,Default,,0,0,0,,I bet they're checking the abilities\Nof the rare daemons delivered yesterday.
+Dialogue: 0,0:13:05.52,0:13:07.98,Default,,0,0,0,,That's where Anna would be if she's here.
+Dialogue: 0,0:13:32.23,0:13:35.44,Default,,0,0,0,,I'd like to ask everyone to gather around.
+Dialogue: 0,0:13:41.81,0:13:43.64,Default,,0,0,0,,{\i1}I'm coming, Anna.{\i0}
+Dialogue: 0,0:13:47.02,0:13:49.85,Default,,0,0,0,,Here at the Peace Organization\NResearch Facility,
+Dialogue: 0,0:13:49.94,0:13:52.07,Default,,0,0,0,,we conduct research on live daemons
+Dialogue: 0,0:13:52.65,0:13:56.40,Default,,0,0,0,,and use our findings\Nto make products such as pharmaceuticals,
+Dialogue: 0,0:13:56.48,0:13:59.40,Default,,0,0,0,,medical equipment,\Nand construction materials.
+Dialogue: 0,0:13:59.90,0:14:01.19,Default,,0,0,0,,This one's amazing.
+Dialogue: 0,0:14:02.90,0:14:04.36,Default,,0,0,0,,That's totally crazy.
+Dialogue: 0,0:14:14.40,0:14:15.23,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:20.77,0:14:21.65,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:14:23.15,0:14:24.36,Default,,0,0,0,,What class are you in?
+Dialogue: 0,0:14:27.40,0:14:29.19,Default,,0,0,0,,Never seen you before.
+Dialogue: 0,0:14:32.69,0:14:34.61,Default,,0,0,0,,Please don't touch the exhibits.
+Dialogue: 0,0:14:34.69,0:14:36.57,Default,,0,0,0,,- Crap.\N- Told you so.
+Dialogue: 0,0:14:36.65,0:14:37.48,Default,,0,0,0,,What?
+Dialogue: 0,0:15:02.44,0:15:05.15,Default,,0,0,0,,That's the guy who took Anna!
+Dialogue: 0,0:15:06.10,0:15:08.81,Default,,0,0,0,,That's Mr. Kokonoe,\Nleader of the daemon capture squad.
+Dialogue: 0,0:15:10.02,0:15:11.56,Default,,0,0,0,,Let's try a different way.
+Dialogue: 0,0:15:21.10,0:15:22.27,Default,,0,0,0,,I'm starving.
+Dialogue: 0,0:15:28.27,0:15:31.69,Default,,0,0,0,,Hupy!
+Dialogue: 0,0:15:39.81,0:15:41.02,Default,,0,0,0,,Is everything okay?
+Dialogue: 0,0:15:41.10,0:15:43.60,Default,,0,0,0,,The daemons can be put to work anytime.
+Dialogue: 0,0:15:43.69,0:15:46.82,Default,,0,0,0,,They always have\Nsuch nasty looks on their faces.
+Dialogue: 0,0:15:47.48,0:15:48.81,Default,,0,0,0,,Don't say that.
+Dialogue: 0,0:15:49.31,0:15:53.89,Default,,0,0,0,,It would be difficult to capture\Ndangerous daemons without their help.
+Dialogue: 0,0:16:03.81,0:16:06.69,Default,,0,0,0,,Don't cut corners when caring for them.
+Dialogue: 0,0:16:07.19,0:16:08.19,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,0:16:13.98,0:16:15.52,Default,,0,0,0,,Chief Ogi, look!
+Dialogue: 0,0:16:16.02,0:16:17.56,Default,,0,0,0,,This is the X-ray.
+Dialogue: 0,0:16:17.65,0:16:20.32,Default,,0,0,0,,There are no bones\Nor even internal organs.
+Dialogue: 0,0:16:21.73,0:16:24.27,Default,,0,0,0,,How the hell is it even alive?
+Dialogue: 0,0:16:27.56,0:16:28.94,Default,,0,0,0,,Mr. Chairman!
+Dialogue: 0,0:16:39.06,0:16:41.98,Default,,0,0,0,,Leave me alone with the daemon.
+Dialogue: 0,0:16:42.77,0:16:44.90,Default,,0,0,0,,Take a break, everyone.
+Dialogue: 0,0:16:45.44,0:16:47.44,Default,,0,0,0,,- You too, Ito.\N- Yes, sir.
+Dialogue: 0,0:16:47.52,0:16:50.15,Default,,0,0,0,,But sir, someone should stand guard.
+Dialogue: 0,0:16:51.90,0:16:54.57,Default,,0,0,0,,I'll be fine. Now go.
+Dialogue: 0,0:17:03.31,0:17:04.39,Default,,0,0,0,,Anna?
+Dialogue: 0,0:17:06.65,0:17:08.36,Default,,0,0,0,,Storage daemon.
+Dialogue: 0,0:17:09.35,0:17:14.18,Default,,0,0,0,,How shall I say this?\NYou are uglier than I imagined.
+Dialogue: 0,0:17:14.90,0:17:16.23,Default,,0,0,0,,Your name is "Anna."
+Dialogue: 0,0:17:16.77,0:17:19.31,Default,,0,0,0,,You were discovered by "Kento Tachibana."
+Dialogue: 0,0:17:20.56,0:17:21.56,Default,,0,0,0,,Is this him?
+Dialogue: 0,0:17:22.98,0:17:24.90,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:25.81,0:17:27.10,Default,,0,0,0,,Wait a second.
+Dialogue: 0,0:17:27.85,0:17:28.85,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:28.94,0:17:30.02,Default,,0,0,0,,Are we lost?
+Dialogue: 0,0:17:30.52,0:17:32.81,Default,,0,0,0,,It's like a maze in here.
+Dialogue: 0,0:17:35.98,0:17:38.11,Default,,0,0,0,,{\i1}Anna.{\i0}
+Dialogue: 0,0:17:39.27,0:17:40.35,Default,,0,0,0,,{\i1}Anna.{\i0}
+Dialogue: 0,0:17:40.44,0:17:42.44,Default,,0,0,0,,{\i1}Anna!{\i0}
+Dialogue: 0,0:17:43.77,0:17:44.81,Default,,0,0,0,,Anna?
+Dialogue: 0,0:17:45.73,0:17:48.11,Default,,0,0,0,,I heard her! In that direction.
+Dialogue: 0,0:17:48.19,0:17:49.48,Default,,0,0,0,,Anna's that way!
+Dialogue: 0,0:17:49.98,0:17:51.19,Default,,0,0,0,,How do you know?
+Dialogue: 0,0:17:51.69,0:17:54.48,Default,,0,0,0,,I could sense it somehow.\NLet's go, Ms. Kaede!
+Dialogue: 0,0:18:01.40,0:18:02.98,Default,,0,0,0,,What's taking so long?
+Dialogue: 0,0:18:05.06,0:18:06.06,Default,,0,0,0,,Huh?
+Dialogue: 0,0:18:07.44,0:18:08.48,Default,,0,0,0,,Sorry we're late.
+Dialogue: 0,0:18:09.85,0:18:11.52,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:18:14.23,0:18:16.31,Default,,0,0,0,,It was 18 years ago.
+Dialogue: 0,0:18:20.15,0:18:26.36,Default,,0,0,0,,A daemon with the same ability\Nas you was found on an island.
+Dialogue: 0,0:18:26.44,0:18:30.27,Default,,0,0,0,,But it seems the daemon's ability\Ngot out of control,
+Dialogue: 0,0:18:30.35,0:18:33.02,Default,,0,0,0,,and the island vanished from this world.
+Dialogue: 0,0:18:33.81,0:18:37.77,Default,,0,0,0,,The specimen drew everything\Ninto another dimension
+Dialogue: 0,0:18:37.85,0:18:40.02,Default,,0,0,0,,and then disappeared.
+Dialogue: 0,0:18:41.31,0:18:44.81,Default,,0,0,0,,They say it even stored its own body.
+Dialogue: 0,0:18:45.56,0:18:47.48,Default,,0,0,0,,You are a threat to this world.
+Dialogue: 0,0:18:48.06,0:18:51.39,Default,,0,0,0,,The boundary of the hole\Nthat leads to your storage space
+Dialogue: 0,0:18:51.90,0:18:54.32,Default,,0,0,0,,is also the end point of this world.
+Dialogue: 0,0:18:54.81,0:18:59.77,Default,,0,0,0,,Our entire world shall vanish\Nif that hole keeps growing.
+Dialogue: 0,0:18:59.85,0:19:01.89,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:01.98,0:19:03.44,Default,,0,0,0,,You wish to see the boy?
+Dialogue: 0,0:19:04.02,0:19:07.06,Default,,0,0,0,,{\i1}You, a mere daemon,{\i0}\N{\i1}feel affection for a human?{\i0}
+Dialogue: 0,0:19:07.94,0:19:09.32,Default,,0,0,0,,Don't you understand?
+Dialogue: 0,0:19:09.40,0:19:12.44,Default,,0,0,0,,You shall only bring\Nmisfortune upon the boy.
+Dialogue: 0,0:19:21.40,0:19:23.86,Default,,0,0,0,,Anna is in Lab D, right?
+Dialogue: 0,0:19:23.94,0:19:24.77,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:19:29.85,0:19:33.77,Default,,0,0,0,,Stromatolites really do look the best\Nwhen viewed from this angle.
+Dialogue: 0,0:19:33.85,0:19:36.98,Default,,0,0,0,,No, this angle. Or maybe this angle.
+Dialogue: 0,0:19:37.06,0:19:39.48,Default,,0,0,0,,They're so shiny and glossy.
+Dialogue: 0,0:19:39.56,0:19:42.85,Default,,0,0,0,,They have a totally conical shape and…
+Dialogue: 0,0:19:55.69,0:19:57.19,Default,,0,0,0,,She's scary but cool!
+Dialogue: 0,0:20:09.69,0:20:10.73,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:20:14.10,0:20:16.64,Default,,0,0,0,,What are you doing? Someone will spot you.
+Dialogue: 0,0:20:17.40,0:20:20.15,Default,,0,0,0,,This daemon says\Nshe wants to get out of here.
+Dialogue: 0,0:22:50.77,0:22:55.77,Default,,0,0,0,,Subtitle translation by: Jason Franzman

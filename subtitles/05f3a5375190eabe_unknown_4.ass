@@ -1,0 +1,238 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:32.60,0:02:35.02,Default,,0,0,0,,Kau nak guna kuasa daemon kau?
+Dialogue: 0,0:02:35.69,0:02:39.02,Default,,0,0,0,,Ya, aku akan taburkan\Nsisik Hupy melalui bolong udara.
+Dialogue: 0,0:02:39.77,0:02:41.60,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:02:50.90,0:02:53.78,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:02:54.27,0:02:55.27,Default,,0,0,0,,Mari lakukannya!
+Dialogue: 0,0:02:57.31,0:02:58.81,Default,,0,0,0,,Dah selamat untuk dibuka?
+Dialogue: 0,0:03:13.40,0:03:14.53,Default,,0,0,0,,Hebatnya!
+Dialogue: 0,0:03:15.23,0:03:19.44,Default,,0,0,0,,Ia cuba melepaskan diri menggunakan objek\Ndi dalam ruang penyimpanannya.
+Dialogue: 0,0:03:22.40,0:03:24.07,Default,,0,0,0,,Menarik betul!
+Dialogue: 0,0:03:24.15,0:03:27.57,Default,,0,0,0,,Apa agaknya yang ada di dalam badan kau?
+Dialogue: 0,0:03:38.31,0:03:42.06,Default,,0,0,0,,{\i1}Penduduk sekalian, tahukah anda,{\i0}\N{\i1}sejak bencana daemon berlaku…{\i0}
+Dialogue: 0,0:03:42.15,0:03:45.28,Default,,0,0,0,,Kento!
+Dialogue: 0,0:03:47.23,0:03:48.81,Default,,0,0,0,,Tunggu, Kento!
+Dialogue: 0,0:03:51.35,0:03:54.27,Default,,0,0,0,,Kamu mesti lapar.\NApa kata kita makan dulu?
+Dialogue: 0,0:03:54.77,0:03:57.77,Default,,0,0,0,,Takoyaki atau okonomiyaki?\NKamu nak makan apa?
+Dialogue: 0,0:03:59.44,0:04:00.44,Default,,0,0,0,,Cik Kaede.
+Dialogue: 0,0:04:01.06,0:04:04.56,Default,,0,0,0,,Saya kena dapatkan semula Anna\Nsebelum terlambat.
+Dialogue: 0,0:04:05.94,0:04:07.77,Default,,0,0,0,,{\an8}Tunggu! Kamu nak ke mana?
+Dialogue: 0,0:04:13.10,0:04:14.35,Default,,0,0,0,,ORGANISASI KEAMANAN
+Dialogue: 0,0:04:14.44,0:04:17.94,Default,,0,0,0,,{\an8}{\i1}Penduduk sekalian, tahukah anda,{\i0}\N{\i1}sejak bencana daemon berlaku,{\i0}
+Dialogue: 0,0:04:18.02,0:04:22.02,Default,,0,0,0,,{\an8}{\i1}zon yang boleh didiami manusia{\i0}\N{\i1}semakin hari semakin kecil?{\i0}
+Dialogue: 0,0:04:22.60,0:04:26.31,Default,,0,0,0,,{\an8}{\i1}Namun, jangan risau.{\i0}\N{\i1}Kami di Organisasi Keamanan{\i0}
+Dialogue: 0,0:04:26.40,0:04:31.53,Default,,0,0,0,,{\an8}{\i1}bekerja siang dan malam{\i0}\N{\i1}untuk menjamin masa depan yang cerah.{\i0}
+Dialogue: 0,0:04:32.90,0:04:34.44,Default,,0,0,0,,Saya perlu ke sana!
+Dialogue: 0,0:04:35.15,0:04:38.90,Default,,0,0,0,,Saya tahu Anna comel,\Ntapi mereka tak patut culik dia!
+Dialogue: 0,0:04:58.40,0:05:00.90,Default,,0,0,0,,{\an8}JABATAN UJI KAJI DAEMON
+Dialogue: 0,0:05:00.98,0:05:03.11,Default,,0,0,0,,ZON KESELAMATAN
+Dialogue: 0,0:05:03.19,0:05:05.48,Default,,0,0,0,,AMARAN\NDAEMON!!
+Dialogue: 0,0:05:05.56,0:05:06.89,Default,,0,0,0,,DIBENARKAN
+Dialogue: 0,0:05:20.06,0:05:22.64,Default,,0,0,0,,Rupanya menakutkan betul.
+Dialogue: 0,0:05:23.40,0:05:25.73,Default,,0,0,0,,Itu salah satu bahan uji kaji kami.
+Dialogue: 0,0:05:25.81,0:05:28.85,Default,,0,0,0,,Saya siat kulit kepalanya\Nuntuk mengkajinya.
+Dialogue: 0,0:05:29.44,0:05:30.86,Default,,0,0,0,,Kenapa awak buat begitu?
+Dialogue: 0,0:05:31.85,0:05:35.73,Default,,0,0,0,,Ia merembeskan bendalir badan\Nyang membuatkan rambut lebih lebat.
+Dialogue: 0,0:05:35.81,0:05:38.64,Default,,0,0,0,,Dengannya, kami hasilkan\Nformula pelebat rambut
+Dialogue: 0,0:05:38.73,0:05:40.86,Default,,0,0,0,,yang mendapat sambutan hangat.
+Dialogue: 0,0:05:42.15,0:05:46.48,Default,,0,0,0,,Bendalir yang sama juga\Ndigunakan sebagai pewarna rambut.
+Dialogue: 0,0:05:46.56,0:05:48.02,Default,,0,0,0,,Jijiknya!
+Dialogue: 0,0:05:48.10,0:05:50.68,Default,,0,0,0,,{\an8}JABATAN PENYELIDIKAN ALAM SEKITAR
+Dialogue: 0,0:05:55.48,0:05:58.36,Default,,0,0,0,,Tumpang tanya, awak ada nampak Tuan Ogi?
+Dialogue: 0,0:05:58.90,0:06:02.61,Default,,0,0,0,,Dia di pusat penyelidikan.\NAda spesimen luar biasa baru tiba.
+Dialogue: 0,0:06:03.35,0:06:06.77,Default,,0,0,0,,Ini senarai pelawat esok.\NDia suruh aku beri kepada kau.
+Dialogue: 0,0:06:09.40,0:06:10.78,Default,,0,0,0,,Biar betul?
+Dialogue: 0,0:06:10.85,0:06:13.73,Default,,0,0,0,,Pelajar sekolah lama saya nak datang esok?
+Dialogue: 0,0:06:19.69,0:06:20.73,Default,,0,0,0,,Senior!
+Dialogue: 0,0:06:22.02,0:06:25.44,Default,,0,0,0,,{\i1}Dewa yang tak terkira banyaknya{\i0}\N{\i1}takkan meninggalkan kita.{\i0}
+Dialogue: 0,0:06:26.44,0:06:30.52,Default,,0,0,0,,{\i1}Mari kita hapuskan semua daemon{\i0}\N{\i1}dan pulihkan Bumi kepada asal!{\i0}
+Dialogue: 0,0:06:31.52,0:06:33.44,Default,,0,0,0,,{\i1}Daemon ialah makhluk yang jelik!{\i0}
+Dialogue: 0,0:06:36.27,0:06:39.65,Default,,0,0,0,,{\i1}Dewa yang tak terkira banyaknya{\i0}\N{\i1}takkan meninggalkan kita.{\i0}
+Dialogue: 0,0:06:40.23,0:06:43.90,Default,,0,0,0,,{\i1}Mari kita hapuskan semua daemon{\i0}\N{\i1}dan pulihkan Bumi kepada asal!{\i0}
+Dialogue: 0,0:06:47.94,0:06:48.94,Default,,0,0,0,,Ichinose.
+Dialogue: 0,0:06:49.69,0:06:50.65,Default,,0,0,0,,Ichinose!
+Dialogue: 0,0:06:50.73,0:06:52.90,Default,,0,0,0,,Wah, lama tak jumpa!
+Dialogue: 0,0:06:52.98,0:06:55.48,Default,,0,0,0,,Awak dah kembali ke Osaka!
+Dialogue: 0,0:06:57.35,0:06:58.48,Default,,0,0,0,,Igisu.
+Dialogue: 0,0:06:58.56,0:06:59.39,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:07:00.90,0:07:02.32,Default,,0,0,0,,Ini Kento.
+Dialogue: 0,0:07:02.40,0:07:04.32,Default,,0,0,0,,Ini Ichinose.
+Dialogue: 0,0:07:04.40,0:07:08.15,Default,,0,0,0,,Dia junior saya di sekolah menengah\Ndan kini bekerja di Organisasi Keamanan.
+Dialogue: 0,0:07:08.23,0:07:09.61,Default,,0,0,0,,Organisasi Keamanan?
+Dialogue: 0,0:07:10.40,0:07:12.94,Default,,0,0,0,,Kenapa dia terkejut sangat?
+Dialogue: 0,0:07:13.02,0:07:14.60,Default,,0,0,0,,Panjang ceritanya.
+Dialogue: 0,0:07:15.15,0:07:17.36,Default,,0,0,0,,Saya akan cerita di rumah awak nanti.
+Dialogue: 0,0:07:36.31,0:07:40.44,Default,,0,0,0,,Kento, saya tahu awak risaukan Anna,
+Dialogue: 0,0:07:40.52,0:07:42.06,Default,,0,0,0,,tapi awak kena makan.
+Dialogue: 0,0:07:42.65,0:07:45.69,Default,,0,0,0,,Kaede senior saya di kelab memanah.
+Dialogue: 0,0:07:46.19,0:07:50.57,Default,,0,0,0,,Saya selalu sediakan hidangan sebegini\Nuntuk semua orang selepas latihan.
+Dialogue: 0,0:07:56.10,0:07:57.48,Default,,0,0,0,,Panasnya.
+Dialogue: 0,0:07:58.31,0:07:59.60,Default,,0,0,0,,Sedap betul.
+Dialogue: 0,0:08:00.10,0:08:02.27,Default,,0,0,0,,Kalaulah saya boleh kongsi dengan Anna.
+Dialogue: 0,0:08:05.06,0:08:07.81,Default,,0,0,0,,Jadi, dia nak selamatkan Anna, ya?
+Dialogue: 0,0:08:07.90,0:08:12.15,Default,,0,0,0,,Kemungkinan besar, Anna dibawa\Nke Pusat Penyelidikan Organisasi Keamanan.
+Dialogue: 0,0:08:12.65,0:08:14.48,Default,,0,0,0,,Saya harap awak dapat bantu kami.
+Dialogue: 0,0:08:15.44,0:08:17.98,Default,,0,0,0,,Tolonglah! Kami perlu bantuan awak!
+Dialogue: 0,0:08:18.06,0:08:20.89,Default,,0,0,0,,Saya sangat risaukan Anna!
+Dialogue: 0,0:08:21.60,0:08:22.60,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:08:23.10,0:08:25.73,Default,,0,0,0,,Awak cuba pujuk saya, Igisu?
+Dialogue: 0,0:08:25.81,0:08:28.64,Default,,0,0,0,,- Igigi.\N- Awak memang baik.
+Dialogue: 0,0:08:31.44,0:08:34.90,Default,,0,0,0,,Peliknya dia.\NDia macam faham perasaan daemon.
+Dialogue: 0,0:08:36.23,0:08:40.65,Default,,0,0,0,,Kenapa awak tak minta saja\Npertolongan pengerusi?
+Dialogue: 0,0:08:41.15,0:08:42.36,Default,,0,0,0,,Pengerusi?
+Dialogue: 0,0:08:43.69,0:08:47.82,Default,,0,0,0,,Organisasi Keamanan\Nditubuhkan oleh datuk saya.
+Dialogue: 0,0:08:49.40,0:08:50.86,Default,,0,0,0,,Apa?
+Dialogue: 0,0:08:51.60,0:08:54.02,Default,,0,0,0,,Namun, saya tak rasa Anna akan dilepaskan
+Dialogue: 0,0:08:54.60,0:08:56.43,Default,,0,0,0,,walaupun saya yang minta.
+Dialogue: 0,0:09:03.15,0:09:04.19,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:09:07.48,0:09:09.56,Default,,0,0,0,,Kenapa awak tolong dia?
+Dialogue: 0,0:09:12.81,0:09:15.14,Default,,0,0,0,,Manusia dan daemon hidup bersama.
+Dialogue: 0,0:09:15.85,0:09:19.93,Default,,0,0,0,,Apabila saya tengok Kento dan Anna,\Nsaya rasa itu tak mustahil.
+Dialogue: 0,0:09:21.81,0:09:23.10,Default,,0,0,0,,Hidup bersama?
+Dialogue: 0,0:09:23.90,0:09:27.32,Default,,0,0,0,,Bukankah itu sebabnya\Nawak jadi pengguna daemon?
+Dialogue: 0,0:09:28.06,0:09:29.06,Default,,0,0,0,,Ya.
+Dialogue: 0,0:09:29.56,0:09:31.48,Default,,0,0,0,,Namun, saya risau.
+Dialogue: 0,0:09:33.65,0:09:36.78,Default,,0,0,0,,{\an8}Jika mereka pisahkan\NAnna dan Kento begini,
+Dialogue: 0,0:09:38.60,0:09:41.23,Default,,0,0,0,,seluruh bandar Osaka boleh lenyap.
+Dialogue: 0,0:09:44.73,0:09:46.19,Default,,0,0,0,,Ichinose, tolonglah.
+Dialogue: 0,0:09:46.27,0:09:47.40,Default,,0,0,0,,Bantu kami.
+Dialogue: 0,0:09:47.48,0:09:49.27,Default,,0,0,0,,Tunggu dulu.
+Dialogue: 0,0:09:52.73,0:09:54.11,Default,,0,0,0,,Saya tahu!
+Dialogue: 0,0:09:54.60,0:09:57.23,Default,,0,0,0,,Ada satu cara untuk selamatkan Anna.
+Dialogue: 0,0:10:08.48,0:10:09.40,Default,,0,0,0,,Anna?
+Dialogue: 0,0:10:13.35,0:10:14.56,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:15.94,0:10:16.82,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:20.48,0:10:21.69,Default,,0,0,0,,Baik, mulakan.
+Dialogue: 0,0:10:25.23,0:10:26.06,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:28.73,0:10:29.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:30.48,0:10:32.56,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:32.65,0:10:33.98,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:34.06,0:10:35.69,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:39.02,0:10:39.94,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:41.60,0:10:43.68,Default,,0,0,0,,Hilang! Ia menyimpannya?
+Dialogue: 0,0:10:44.19,0:10:47.23,Default,,0,0,0,,Rasanya begitu.\NTak nampak macam dia mencabutnya.
+Dialogue: 0,0:10:48.02,0:10:51.19,Default,,0,0,0,,Dia menanggalkannya dengan menyimpan\Nskru dan bahagian lain.
+Dialogue: 0,0:10:51.85,0:10:55.64,Default,,0,0,0,,Mari jalankan ujian seterusnya.\NTak sabar nak tengok apa berlaku!
+Dialogue: 0,0:11:04.19,0:11:05.02,Default,,0,0,0,,Anna?
+Dialogue: 0,0:11:09.56,0:11:12.60,Default,,0,0,0,,Ito, berapa umur kamu sekarang?
+Dialogue: 0,0:11:13.10,0:11:14.43,Default,,0,0,0,,Dua puluh tujuh tahun.
+Dialogue: 0,0:11:14.94,0:11:16.02,Default,,0,0,0,,Yakah?
+Dialogue: 0,0:11:16.73,0:11:20.98,Default,,0,0,0,,Anak perempuan saya sebaya kamu\Nwaktu dia hilang bersama Pulau Seori.
+Dialogue: 0,0:11:22.85,0:11:26.14,Default,,0,0,0,,Ada apa-apa yang kita tahu\Ntentang daemon yang ditangkap itu?
+Dialogue: 0,0:11:26.23,0:11:30.36,Default,,0,0,0,,Pasukan penyelidik\Nsedang mengumpul data ketika ini.
+Dialogue: 0,0:11:31.15,0:11:33.94,Default,,0,0,0,,Namun, ada satu perkara yang dirisaukan.
+Dialogue: 0,0:11:34.02,0:11:34.85,Default,,0,0,0,,Apa?
+Dialogue: 0,0:11:35.65,0:11:40.36,Default,,0,0,0,,Bukan budak itu saja\Nyang bersama daemon itu.
+Dialogue: 0,0:11:45.23,0:11:46.23,Default,,0,0,0,,Kaede?
+Dialogue: 0,0:12:00.81,0:12:03.52,Default,,0,0,0,,- Igigi.\N- Boleh tak awak senyap?
+Dialogue: 0,0:12:04.23,0:12:09.02,Default,,0,0,0,,Ini saja cara untuk bawa awak masuk.
+Dialogue: 0,0:12:09.10,0:12:10.18,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:12:20.27,0:12:22.44,Default,,0,0,0,,Alamak! Apa aku nak buat?
+Dialogue: 0,0:12:26.52,0:12:32.90,Default,,0,0,0,,TANDAS LELAKI
+Dialogue: 0,0:12:37.02,0:12:38.40,Default,,0,0,0,,ZON KESELAMATAN
+Dialogue: 0,0:12:42.31,0:12:44.14,Default,,0,0,0,,JABATAN UJI KAJI DAEMON
+Dialogue: 0,0:12:58.73,0:13:00.94,Default,,0,0,0,,Nampaknya, Makmal D sedang digunakan.
+Dialogue: 0,0:13:01.02,0:13:03.98,Default,,0,0,0,,Mesti mereka sedang uji\Nkebolehan daemon luar biasa
+Dialogue: 0,0:13:04.06,0:13:05.44,Default,,0,0,0,,yang dihantar semalam.
+Dialogue: 0,0:13:05.52,0:13:07.56,Default,,0,0,0,,Pasti Anna berada di situ.
+Dialogue: 0,0:13:14.44,0:13:20.23,Default,,0,0,0,,{\an8}ORGANISASI KEAMANAN
+Dialogue: 0,0:13:32.23,0:13:35.44,Default,,0,0,0,,Pelawat sekalian, sila berkumpul di sini.
+Dialogue: 0,0:13:41.81,0:13:43.64,Default,,0,0,0,,{\i1}Anna, saya datang.{\i0}
+Dialogue: 0,0:13:47.02,0:13:52.06,Default,,0,0,0,,Di Pusat Penyelidikan Organisasi Keamanan,\Nkami jalankan kajian ke atas daemon hidup.
+Dialogue: 0,0:13:52.65,0:13:56.40,Default,,0,0,0,,Penemuannya digunakan\Nuntuk menghasilkan produk farmaseutikal,
+Dialogue: 0,0:13:56.48,0:13:59.81,Default,,0,0,0,,alat perubatan, dan bahan binaan.
+Dialogue: 0,0:13:59.90,0:14:01.19,Default,,0,0,0,,Hebat betul yang ini.
+Dialogue: 0,0:14:02.10,0:14:05.02,Default,,0,0,0,,KAKITANGAN SAHAJA\NBILIK PERKHIDMATAN
+Dialogue: 0,0:14:14.81,0:14:15.81,Default,,0,0,0,,Apa?
+Dialogue: 0,0:14:20.77,0:14:21.65,Default,,0,0,0,,Siapa kau?
+Dialogue: 0,0:14:23.23,0:14:24.36,Default,,0,0,0,,Kau kelas mana?
+Dialogue: 0,0:14:27.40,0:14:29.19,Default,,0,0,0,,Aku tak pernah tengok kau.
+Dialogue: 0,0:14:32.69,0:14:34.86,Default,,0,0,0,,Jangan sentuh barang pameran.
+Dialogue: 0,0:14:34.94,0:14:36.57,Default,,0,0,0,,- Alamak.\N- Aku dah cakap.
+Dialogue: 0,0:14:36.65,0:14:37.48,Default,,0,0,0,,Apa?
+Dialogue: 0,0:14:37.56,0:14:41.10,Default,,0,0,0,,BILIK PERKHIDMATAN
+Dialogue: 0,0:14:44.06,0:14:49.48,Default,,0,0,0,,TINGKAT
+Dialogue: 0,0:14:57.44,0:15:01.61,Default,,0,0,0,,BILIK PERKHIDMATAN
+Dialogue: 0,0:15:02.44,0:15:05.02,Default,,0,0,0,,Itulah orang yang ambil Anna.
+Dialogue: 0,0:15:06.10,0:15:08.81,Default,,0,0,0,,Itu ketua skuad penangkap daemon,\NEn. Kokonoe.
+Dialogue: 0,0:15:10.02,0:15:11.56,Default,,0,0,0,,Mari kita cuba jalan lain.
+Dialogue: 0,0:15:21.10,0:15:22.27,Default,,0,0,0,,Laparnya.
+Dialogue: 0,0:15:28.27,0:15:31.69,Default,,0,0,0,,Hupy!
+Dialogue: 0,0:15:39.81,0:15:41.02,Default,,0,0,0,,Semuanya okey?
+Dialogue: 0,0:15:41.10,0:15:43.60,Default,,0,0,0,,Kesemua daemon sedia untuk bekerja. 4
+Dialogue: 0,0:15:43.69,0:15:46.82,Default,,0,0,0,,Muka daemon-daemon ini memang menakutkan.
+Dialogue: 0,0:15:47.52,0:15:48.81,Default,,0,0,0,,Jangan cakap begitu.
+Dialogue: 0,0:15:49.35,0:15:53.93,Default,,0,0,0,,Susah nak tangkap daemon berbahaya\Ntanpa bantuan mereka.
+Dialogue: 0,0:16:03.81,0:16:06.69,Default,,0,0,0,,Jangan culas semasa menjaga mereka.
+Dialogue: 0,0:16:07.19,0:16:08.07,Default,,0,0,0,,Baik!
+Dialogue: 0,0:16:13.98,0:16:15.52,Default,,0,0,0,,Tuan Ogi, tengok ini.
+Dialogue: 0,0:16:16.06,0:16:17.56,Default,,0,0,0,,Ini radiografnya.
+Dialogue: 0,0:16:17.65,0:16:20.32,Default,,0,0,0,,Tiada tulang mahupun organ dalaman.
+Dialogue: 0,0:16:21.73,0:16:24.27,Default,,0,0,0,,Bagaimana ia boleh hidup?
+Dialogue: 0,0:16:27.56,0:16:28.69,Default,,0,0,0,,Tuan Pengerusi!
+Dialogue: 0,0:16:39.06,0:16:41.98,Default,,0,0,0,,Tinggalkan saya sendirian\Ndengan daemon ini.
+Dialogue: 0,0:16:42.77,0:16:44.90,Default,,0,0,0,,Kamu semua rehatlah dulu.
+Dialogue: 0,0:16:45.44,0:16:47.44,Default,,0,0,0,,- Kamu pun, Ito.\N- Baik.
+Dialogue: 0,0:16:48.02,0:16:50.15,Default,,0,0,0,,Tapi, elok seseorang temankan tuan.
+Dialogue: 0,0:16:51.94,0:16:54.57,Default,,0,0,0,,Saya takkan apa-apa. Pergi.
+Dialogue: 0,0:17:03.31,0:17:04.39,Default,,0,0,0,,Anna?
+Dialogue: 0,0:17:06.65,0:17:08.36,Default,,0,0,0,,Daemon penyimpan.
+Dialogue: 0,0:17:09.35,0:17:14.18,Default,,0,0,0,,Bagaimana aku nak kata, ya?\NKau lebih hodoh daripada aku bayangkan.
+Dialogue: 0,0:17:14.90,0:17:16.23,Default,,0,0,0,,Nama kau "Anna".
+Dialogue: 0,0:17:16.77,0:17:19.31,Default,,0,0,0,,Kau ditemui oleh "Tachibana Kento".
+Dialogue: 0,0:17:20.56,0:17:21.56,Default,,0,0,0,,Inikah dia?
+Dialogue: 0,0:17:23.02,0:17:24.90,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:25.81,0:17:27.10,Default,,0,0,0,,Tunggu sekejap.
+Dialogue: 0,0:17:27.85,0:17:28.85,Default,,0,0,0,,Apa?
+Dialogue: 0,0:17:28.94,0:17:30.02,Default,,0,0,0,,Kita sesatkah?
+Dialogue: 0,0:17:30.52,0:17:32.81,Default,,0,0,0,,Tempat ini berselirat.
+Dialogue: 0,0:17:35.98,0:17:38.11,Default,,0,0,0,,{\i1}Anna.{\i0}
+Dialogue: 0,0:17:39.27,0:17:40.35,Default,,0,0,0,,{\i1}Anna.{\i0}
+Dialogue: 0,0:17:40.44,0:17:42.44,Default,,0,0,0,,{\i1}Anna!{\i0}
+Dialogue: 0,0:17:43.77,0:17:44.81,Default,,0,0,0,,Anna?
+Dialogue: 0,0:17:45.73,0:17:48.11,Default,,0,0,0,,Saya dengar dia! Arah sana.
+Dialogue: 0,0:17:48.19,0:17:49.48,Default,,0,0,0,,Anna di sana!
+Dialogue: 0,0:17:49.98,0:17:51.19,Default,,0,0,0,,Bagaimana awak tahu?
+Dialogue: 0,0:17:51.69,0:17:54.48,Default,,0,0,0,,Saya dapat rasakannya. Mari, Cik Kaede!
+Dialogue: 0,0:18:01.40,0:18:02.98,Default,,0,0,0,,Kenapa lama sangat?
+Dialogue: 0,0:18:07.44,0:18:08.52,Default,,0,0,0,,Maaf sebab lambat.
+Dialogue: 0,0:18:09.85,0:18:11.52,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:18:14.23,0:18:16.86,Default,,0,0,0,,Kejadian itu berlaku 18 tahun lalu.
+Dialogue: 0,0:18:20.15,0:18:23.19,Default,,0,0,0,,Daemon dengan kebolehan macam kau
+Dialogue: 0,0:18:23.69,0:18:26.36,Default,,0,0,0,,ditemui di sebuah pulau.
+Dialogue: 0,0:18:26.44,0:18:30.27,Default,,0,0,0,,Namun, kebolehan daemon itu\Njadi tak terkawal,
+Dialogue: 0,0:18:30.35,0:18:33.02,Default,,0,0,0,,lalu melenyapkan pulau itu dari dunia ini.
+Dialogue: 0,0:18:33.81,0:18:40.60,Default,,0,0,0,,Spesimen itu menarik semuanya\Nke dimensi lain, kemudian lenyap.
+Dialogue: 0,0:18:41.31,0:18:44.81,Default,,0,0,0,,Malah, ia menyimpan badannya sendiri.
+Dialogue: 0,0:18:45.56,0:18:47.48,Default,,0,0,0,,Kau ancaman kepada dunia ini.
+Dialogue: 0,0:18:48.06,0:18:51.39,Default,,0,0,0,,Lohong yang membawa\Nkepada ruang penyimpanan kau
+Dialogue: 0,0:18:51.90,0:18:54.32,Default,,0,0,0,,juga membawa kepada penamat dunia ini.
+Dialogue: 0,0:18:54.81,0:18:59.77,Default,,0,0,0,,Dunia kami akan lenyap\Njika lohong itu terus membesar.
+Dialogue: 0,0:18:59.85,0:19:01.89,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:01.98,0:19:03.44,Default,,0,0,0,,Kau nak jumpa budak ini?
+Dialogue: 0,0:19:04.02,0:19:07.06,Default,,0,0,0,,{\i1}Kau, seekor daemon,{\i0}\N{\i1}rasa sayang kepada manusia?{\i0}
+Dialogue: 0,0:19:07.94,0:19:09.32,Default,,0,0,0,,Kau tak fahamkah?
+Dialogue: 0,0:19:09.40,0:19:12.44,Default,,0,0,0,,Kau hanya akan bawa malang\Nkepada budak ini!
+Dialogue: 0,0:19:21.40,0:19:23.86,Default,,0,0,0,,Anna di Makmal D, bukan?
+Dialogue: 0,0:19:23.94,0:19:24.77,Default,,0,0,0,,Ya.
+Dialogue: 0,0:19:29.85,0:19:33.77,Default,,0,0,0,,Stromatolit nampak cantik\Napabila dilihat dari sudut ini.
+Dialogue: 0,0:19:33.85,0:19:36.98,Default,,0,0,0,,Tidak, sudut ini. Mungkin juga sudut ini.
+Dialogue: 0,0:19:37.06,0:19:39.48,Default,,0,0,0,,Ia sungguh berkilat.
+Dialogue: 0,0:19:39.56,0:19:42.85,Default,,0,0,0,,Ia mempunyai bentuk kon dan…
+Dialogue: 0,0:19:55.69,0:19:57.36,Default,,0,0,0,,Menakutkan, tapi hebat!
+Dialogue: 0,0:20:09.69,0:20:10.73,Default,,0,0,0,,Apa awak cakap?
+Dialogue: 0,0:20:14.10,0:20:16.64,Default,,0,0,0,,Apa kamu buat? Orang nampak nanti.
+Dialogue: 0,0:20:17.40,0:20:20.15,Default,,0,0,0,,Daemon ini cakap dia nak keluar dari sini.
+Dialogue: 0,0:22:52.02,0:22:54.40,Default,,0,0,0,,Terjemahan sari kata oleh Syahmi Sapperi

@@ -1,0 +1,215 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:32.60,0:02:35.60,Default,,0,0,0,,Gagamitin mo ang kapangyarihan ng daemon?
+Dialogue: 0,0:02:35.69,0:02:39.02,Default,,0,0,0,,Oo, ipapasok ko ang kaliskis\Nni Hupy sa air vent.
+Dialogue: 0,0:02:39.85,0:02:41.68,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:02:50.90,0:02:53.78,Default,,0,0,0,,Hupy.
+Dialogue: 0,0:02:54.27,0:02:55.27,Default,,0,0,0,,Gawin na natin!
+Dialogue: 0,0:02:57.31,0:02:58.73,Default,,0,0,0,,Safe ba 'yang buksan?
+Dialogue: 0,0:03:15.31,0:03:19.39,Default,,0,0,0,,Mukhang sinubukan niyang makalabas.
+Dialogue: 0,0:03:22.40,0:03:23.65,Default,,0,0,0,,Masaya ito!
+Dialogue: 0,0:03:23.73,0:03:27.56,Default,,0,0,0,,Ano kayang nangyayari\Nsa loob ng katawan niya?
+Dialogue: 0,0:03:38.31,0:03:42.06,Default,,0,0,0,,{\i1}Mga kababayan, alam n'yo bang{\i0}\N{\i1}mula no'ng nanggulo ang mga daemon…{\i0}
+Dialogue: 0,0:03:42.15,0:03:45.23,Default,,0,0,0,,Kento!
+Dialogue: 0,0:03:47.23,0:03:48.77,Default,,0,0,0,,Sandali, Kento!
+Dialogue: 0,0:03:51.35,0:03:54.27,Default,,0,0,0,,Tiyak gutom ka na. Kumain kaya muna tayo?
+Dialogue: 0,0:03:54.77,0:03:57.77,Default,,0,0,0,,Takoyaki o okonomiyaki? Ano'ng gusto mo?
+Dialogue: 0,0:03:59.44,0:04:00.44,Default,,0,0,0,,Ms. Kaede.
+Dialogue: 0,0:04:01.06,0:04:04.56,Default,,0,0,0,,Kailangang mabawi ko si Anna\Nbago pa mahuli ang lahat.
+Dialogue: 0,0:04:05.94,0:04:07.98,Default,,0,0,0,,{\an8}Teka lang! Saan ka pupunta?
+Dialogue: 0,0:04:14.48,0:04:17.94,Default,,0,0,0,,{\an8}{\i1}Mga kababayan, alam n'yo bang{\i0}\N{\i1}mula no'ng nanggulo ang mga daemon,{\i0}
+Dialogue: 0,0:04:18.02,0:04:22.02,Default,,0,0,0,,{\an8}{\i1}lumiit ang mga lugar na pwedeng matirahan?{\i0}
+Dialogue: 0,0:04:22.60,0:04:25.68,Default,,0,0,0,,{\i1}Pero sinisiguro namin{\i0}\N{\i1}dito sa Peace Organization,{\i0}
+Dialogue: 0,0:04:25.77,0:04:31.52,Default,,0,0,0,,{\i1}na sinisikap naming maging maganda{\i0}\N{\i1}ang kinabukasan ng lahat.{\i0}
+Dialogue: 0,0:04:32.90,0:04:34.44,Default,,0,0,0,,Diyan ako dapat pumunta!
+Dialogue: 0,0:04:35.15,0:04:39.28,Default,,0,0,0,,Alam kong cute si Anna,\Npero ang lakas ng loob nilang kunin siya!
+Dialogue: 0,0:05:03.10,0:05:05.39,Default,,0,0,0,,MAG-IINGAT\NDAEMON!
+Dialogue: 0,0:05:05.48,0:05:06.90,Default,,0,0,0,,PINAHIHINTULUTAN
+Dialogue: 0,0:05:14.85,0:05:15.77,Default,,0,0,0,,Hala?
+Dialogue: 0,0:05:20.06,0:05:22.64,Default,,0,0,0,,Nakakatakot naman 'to.
+Dialogue: 0,0:05:23.40,0:05:25.73,Default,,0,0,0,,Isa siya sa mga test subject natin.
+Dialogue: 0,0:05:25.81,0:05:28.85,Default,,0,0,0,,Tinuklap ko ang anit niya para pag-aralan.
+Dialogue: 0,0:05:29.44,0:05:30.94,Default,,0,0,0,,Bakit mo ginawa 'yon?
+Dialogue: 0,0:05:31.85,0:05:35.31,Default,,0,0,0,,Naglalabas siya ng body fluid\Nna nakakapagpalago ng buhok.
+Dialogue: 0,0:05:35.81,0:05:41.44,Default,,0,0,0,,Sa tulong no'n, naging matagumpay\Nang hair growth formula na ginawa namin.
+Dialogue: 0,0:05:42.15,0:05:46.48,Default,,0,0,0,,Ginagamit din\Nang fluid na 'yon sa hair dye.
+Dialogue: 0,0:05:46.56,0:05:48.02,Default,,0,0,0,,Grabe!
+Dialogue: 0,0:05:55.48,0:05:58.36,Default,,0,0,0,,Nakita mo ba si Chief Ogi?
+Dialogue: 0,0:05:58.90,0:06:02.86,Default,,0,0,0,,Nasa research facility siya.\NMukhang dumating na ang test subject.
+Dialogue: 0,0:06:03.35,0:06:07.18,Default,,0,0,0,,Ito ang listahan ng mga bisita bukas.\NIbigay ko daw 'to sa 'yo.
+Dialogue: 0,0:06:09.23,0:06:10.77,Default,,0,0,0,,Hindi nga!
+Dialogue: 0,0:06:10.85,0:06:13.73,Default,,0,0,0,,Mga estudyante\Nsa dati kong school ang bisita?
+Dialogue: 0,0:06:18.81,0:06:20.73,Default,,0,0,0,,Naku. Kaede!
+Dialogue: 0,0:06:22.02,0:06:25.44,Default,,0,0,0,,{\i1}Walang hangganan ang Diyos{\i0}\N{\i1}at hindi niya tayo pababayaan.{\i0}
+Dialogue: 0,0:06:26.44,0:06:30.52,Default,,0,0,0,,{\i1}Patayin natin ang daemons{\i0}\N{\i1}at ibalik sa dati ang mundo!{\i0}
+Dialogue: 0,0:06:31.02,0:06:33.40,Default,,0,0,0,,{\i1}Nakakasukang nilalang ang daemons!{\i0}
+Dialogue: 0,0:06:36.27,0:06:39.56,Default,,0,0,0,,{\i1}Walang hangganan ang Diyos{\i0}\N{\i1}at di niya tayo pababayaan.{\i0}
+Dialogue: 0,0:06:40.19,0:06:43.98,Default,,0,0,0,,{\i1}Patayin natin ang daemons{\i0}\N{\i1}at ibalik ang dating kaayusan ng mundo!{\i0}
+Dialogue: 0,0:06:47.94,0:06:50.65,Default,,0,0,0,,Ichinose.
+Dialogue: 0,0:06:50.73,0:06:55.48,Default,,0,0,0,,Hala, ang tagal na nating di nagkikita!\NNakabalik ka na pala sa Osaka!
+Dialogue: 0,0:06:57.35,0:06:58.48,Default,,0,0,0,,Igisu.
+Dialogue: 0,0:06:58.56,0:06:59.60,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:06:59.69,0:07:00.82,Default,,0,0,0,,Sino siya?
+Dialogue: 0,0:07:00.90,0:07:02.32,Default,,0,0,0,,Siya si Kento.
+Dialogue: 0,0:07:02.40,0:07:04.32,Default,,0,0,0,,Ito si Ichinose.
+Dialogue: 0,0:07:04.40,0:07:08.15,Default,,0,0,0,,Junior ko siya sa middle school,\Nnagtatrabaho siya sa Peace Organization.
+Dialogue: 0,0:07:08.23,0:07:09.61,Default,,0,0,0,,Ang Peace Organization?
+Dialogue: 0,0:07:10.40,0:07:12.94,Default,,0,0,0,,Hala, bakit gano'n ang reaksyon niya?
+Dialogue: 0,0:07:13.02,0:07:14.60,Default,,0,0,0,,Naku, mahabang kuwento.
+Dialogue: 0,0:07:15.15,0:07:17.28,Default,,0,0,0,,Doon ko na sa bahay mo ikukuwento.
+Dialogue: 0,0:07:36.31,0:07:41.94,Default,,0,0,0,,Kento, alam kong nag-aalala ka kay Anna,\Npero dapat kumain ka.
+Dialogue: 0,0:07:42.65,0:07:45.69,Default,,0,0,0,,Senior ko si Kaede sa archery club.
+Dialogue: 0,0:07:46.19,0:07:50.57,Default,,0,0,0,,Madalas ko silang ipagluto ng nabe\Npagkatapos ng practice namin.
+Dialogue: 0,0:07:56.10,0:07:57.48,Default,,0,0,0,,Ang init.
+Dialogue: 0,0:07:58.31,0:07:59.60,Default,,0,0,0,,Masarap.
+Dialogue: 0,0:08:00.10,0:08:02.27,Default,,0,0,0,,Sana nandito si Anna.
+Dialogue: 0,0:08:04.94,0:08:07.82,Default,,0,0,0,,Gusto niyang iligtas si Anna, tama?
+Dialogue: 0,0:08:07.90,0:08:12.15,Default,,0,0,0,,Malamang dinala siya\Nsa Peace Organization Research Facility.
+Dialogue: 0,0:08:12.65,0:08:14.48,Default,,0,0,0,,Sana matulungan mo kami.
+Dialogue: 0,0:08:15.44,0:08:17.98,Default,,0,0,0,,Please! Kailangan namin ng tulong mo!
+Dialogue: 0,0:08:18.06,0:08:20.89,Default,,0,0,0,,Sobrang nag-aalala ako kay Anna!
+Dialogue: 0,0:08:21.60,0:08:22.60,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:08:23.10,0:08:25.73,Default,,0,0,0,,Dinadamayan mo ba ako?
+Dialogue: 0,0:08:25.81,0:08:28.64,Default,,0,0,0,,- Igigi.\N- Ang bait mo naman.
+Dialogue: 0,0:08:31.44,0:08:35.69,Default,,0,0,0,,Kakaiba siya, parang naiintindihan niya\Nang damdamin ng daemon.
+Dialogue: 0,0:08:36.19,0:08:40.65,Default,,0,0,0,,Bakit di ka humingi ng tulong\Nkay chairman?
+Dialogue: 0,0:08:41.15,0:08:42.36,Default,,0,0,0,,Ang chairman?
+Dialogue: 0,0:08:43.69,0:08:47.82,Default,,0,0,0,,Lolo ko ang nagtatag\Nng Peace Organization.
+Dialogue: 0,0:08:49.40,0:08:51.44,Default,,0,0,0,,Ano?
+Dialogue: 0,0:08:51.52,0:08:56.35,Default,,0,0,0,,Pero duda akong pakakawalan nila\Nsi Anna kahit makiusap ako.
+Dialogue: 0,0:09:02.65,0:09:04.03,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:09:07.44,0:09:09.52,Default,,0,0,0,,Bakit mo siya tinutulungan?
+Dialogue: 0,0:09:12.81,0:09:15.14,Default,,0,0,0,,Magkasamang mamuhay ang mga tao at daemon.
+Dialogue: 0,0:09:15.90,0:09:19.94,Default,,0,0,0,,Nakita kong posible 'yong mangyari\Nnang makita ko sina Kento at Anna.
+Dialogue: 0,0:09:21.85,0:09:23.39,Default,,0,0,0,,"Magkasamang mamuhay"?
+Dialogue: 0,0:09:23.90,0:09:27.32,Default,,0,0,0,,Kaya ka ba naging daemon user?
+Dialogue: 0,0:09:28.06,0:09:29.06,Default,,0,0,0,,Oo.
+Dialogue: 0,0:09:29.56,0:09:31.48,Default,,0,0,0,,Pero nag-aalala ako.
+Dialogue: 0,0:09:33.65,0:09:37.03,Default,,0,0,0,,Pag ikinulong nila si Anna\Nat inilayo kay Kento gaya niyan,
+Dialogue: 0,0:09:38.69,0:09:41.23,Default,,0,0,0,,baka mawala ang buong Osaka.
+Dialogue: 0,0:09:44.60,0:09:46.18,Default,,0,0,0,,Ichinose, please.
+Dialogue: 0,0:09:46.27,0:09:47.40,Default,,0,0,0,,Tulungan mo kami.
+Dialogue: 0,0:09:47.48,0:09:49.27,Default,,0,0,0,,Teka.
+Dialogue: 0,0:09:52.73,0:09:57.23,Default,,0,0,0,,Alam ko na!\NMay paraan para iligtas si Anna.
+Dialogue: 0,0:10:08.48,0:10:09.40,Default,,0,0,0,,Anna.
+Dialogue: 0,0:10:13.65,0:10:17.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:20.48,0:10:21.61,Default,,0,0,0,,Okay, gawin mo na.
+Dialogue: 0,0:10:25.23,0:10:26.23,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:28.73,0:10:29.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:33.81,0:10:35.69,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:39.02,0:10:39.94,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:41.60,0:10:43.68,Default,,0,0,0,,Nawala! Tinago ba niya 'yon?
+Dialogue: 0,0:10:44.19,0:10:47.23,Default,,0,0,0,,Oo yata kasi parang\Ndi niya naman 'yon sinira.
+Dialogue: 0,0:10:48.02,0:10:51.23,Default,,0,0,0,,Kinalas ang screws at parts no'n\Npara maitago niya.
+Dialogue: 0,0:10:51.85,0:10:55.77,Default,,0,0,0,,Gawin na ang susunod na test.\NNae-excite ako sa mangyayari!
+Dialogue: 0,0:11:04.52,0:11:05.44,Default,,0,0,0,,Anna?
+Dialogue: 0,0:11:09.52,0:11:14.02,Default,,0,0,0,,- Ito, ilang taon ka na?\N- Twenty seven na ako.
+Dialogue: 0,0:11:14.94,0:11:16.02,Default,,0,0,0,,Gano'n ba?
+Dialogue: 0,0:11:16.73,0:11:21.15,Default,,0,0,0,,Kaedad mo ang anak kong babae\Nno'ng nawala siya kasama ng Seori Island.
+Dialogue: 0,0:11:22.85,0:11:29.81,Default,,0,0,0,,- May balita na ba sa nahuling daemon?\N- Kumukuha na ng data ang research team.
+Dialogue: 0,0:11:31.19,0:11:33.48,Default,,0,0,0,,Pero may isang problema.
+Dialogue: 0,0:11:33.98,0:11:34.94,Default,,0,0,0,,Ano 'yon?
+Dialogue: 0,0:11:35.65,0:11:40.36,Default,,0,0,0,,Di lang 'yong bata ang may daemon.
+Dialogue: 0,0:11:45.23,0:11:46.23,Default,,0,0,0,,Si Kaede?
+Dialogue: 0,0:12:00.81,0:12:04.10,Default,,0,0,0,,- Igigi.\N- Pwede bang wag kang maingay?
+Dialogue: 0,0:12:04.19,0:12:09.02,Default,,0,0,0,,Ito lang ang paraan para makapasok ka.
+Dialogue: 0,0:12:09.10,0:12:10.18,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:12:20.27,0:12:22.44,Default,,0,0,0,,Naku! Ano'ng gagawin ko?
+Dialogue: 0,0:12:26.52,0:12:32.90,Default,,0,0,0,,C.R PANLALAKI
+Dialogue: 0,0:12:58.73,0:13:00.86,Default,,0,0,0,,Mukhang Lab D ang ginagamit nila.
+Dialogue: 0,0:13:00.94,0:13:05.44,Default,,0,0,0,,Tiyak pinag-aaralan nila ang kakayahan\Nng mga nahuling daemon kahapon.
+Dialogue: 0,0:13:05.52,0:13:07.98,Default,,0,0,0,,Baka nandoon si Anna\Nkung nandito nga siya.
+Dialogue: 0,0:13:32.23,0:13:35.44,Default,,0,0,0,,Lumapit kayong lahat dito.
+Dialogue: 0,0:13:41.81,0:13:43.64,Default,,0,0,0,,{\i1}Papunta na ako diyan, Anna.{\i0}
+Dialogue: 0,0:13:47.02,0:13:50.06,Default,,0,0,0,,Dito sa Peace Organization\NResearch Facility,
+Dialogue: 0,0:13:50.15,0:13:52.65,Default,,0,0,0,,nire-research namin ang buhay na daemons
+Dialogue: 0,0:13:52.73,0:13:56.40,Default,,0,0,0,,at ginagamit namin ang resulta\Npara sa pharmaceuticals,
+Dialogue: 0,0:13:56.48,0:13:59.40,Default,,0,0,0,,medical equipment,\Nat construction materials.
+Dialogue: 0,0:13:59.90,0:14:01.19,Default,,0,0,0,,Ang galing no'n.
+Dialogue: 0,0:14:02.90,0:14:04.36,Default,,0,0,0,,Ang astig no'n.
+Dialogue: 0,0:14:14.40,0:14:15.23,Default,,0,0,0,,Ha?
+Dialogue: 0,0:14:20.77,0:14:21.65,Default,,0,0,0,,Sino ka?
+Dialogue: 0,0:14:23.15,0:14:24.36,Default,,0,0,0,,Saang klase ka?
+Dialogue: 0,0:14:27.40,0:14:29.19,Default,,0,0,0,,Ngayon lang kita nakita.
+Dialogue: 0,0:14:32.69,0:14:34.52,Default,,0,0,0,,Wag n'yong hawakan ang exhibits.
+Dialogue: 0,0:14:34.60,0:14:36.56,Default,,0,0,0,,- Naku!\N- Sabi ko sa 'yo e.
+Dialogue: 0,0:14:36.65,0:14:37.48,Default,,0,0,0,,Hala?
+Dialogue: 0,0:15:02.44,0:15:05.02,Default,,0,0,0,,Siya 'yong kumuha kay Anna!
+Dialogue: 0,0:15:06.10,0:15:09.27,Default,,0,0,0,,Siya si Mr. Kokonoe,\Nlider ng daemon capture squad.
+Dialogue: 0,0:15:09.98,0:15:11.86,Default,,0,0,0,,Mag-isip tayo ng ibang paraan.
+Dialogue: 0,0:15:21.10,0:15:22.27,Default,,0,0,0,,Nagugutom na ako.
+Dialogue: 0,0:15:28.27,0:15:31.69,Default,,0,0,0,,Hupy!
+Dialogue: 0,0:15:39.81,0:15:41.02,Default,,0,0,0,,Ayos lang ba ang lahat?
+Dialogue: 0,0:15:41.10,0:15:43.60,Default,,0,0,0,,Pwede nang gamitin\Nang mga daemon anumang oras.
+Dialogue: 0,0:15:43.69,0:15:46.82,Default,,0,0,0,,Laging nakakasuka ang hitsura nila.
+Dialogue: 0,0:15:47.48,0:15:49.23,Default,,0,0,0,,Wag mong sasabihin ‘yan.
+Dialogue: 0,0:15:49.31,0:15:53.89,Default,,0,0,0,,Mahirap at delikadong humuli\Nng daemon kung wala sila.
+Dialogue: 0,0:16:03.81,0:16:06.69,Default,,0,0,0,,Wag mo silang pababayaan.
+Dialogue: 0,0:16:07.19,0:16:08.19,Default,,0,0,0,,Opo, sir!
+Dialogue: 0,0:16:13.98,0:16:15.52,Default,,0,0,0,,Chief Ogi, tingnan mo!
+Dialogue: 0,0:16:16.02,0:16:17.56,Default,,0,0,0,,Ito ang radiograph.
+Dialogue: 0,0:16:17.65,0:16:20.32,Default,,0,0,0,,Wala siyang mga buto o laman-loob.
+Dialogue: 0,0:16:21.73,0:16:24.27,Default,,0,0,0,,Paano siya nabubuhay?
+Dialogue: 0,0:16:27.56,0:16:28.94,Default,,0,0,0,,Mr. Chairman!
+Dialogue: 0,0:16:39.06,0:16:41.98,Default,,0,0,0,,Iwanan n'yo kami ng daemon na 'to.
+Dialogue: 0,0:16:42.77,0:16:44.90,Default,,0,0,0,,Mag-break muna kayo.
+Dialogue: 0,0:16:45.44,0:16:47.44,Default,,0,0,0,,- Ikaw din, Ito.\N- Opo, sir.
+Dialogue: 0,0:16:47.52,0:16:49.81,Default,,0,0,0,,Pero sir, dapat mayroong magbantay.
+Dialogue: 0,0:16:51.90,0:16:54.57,Default,,0,0,0,,Ayos lang ako.  Sige na.
+Dialogue: 0,0:17:03.31,0:17:04.39,Default,,0,0,0,,Anna.
+Dialogue: 0,0:17:06.65,0:17:08.36,Default,,0,0,0,,Storage daemon.
+Dialogue: 0,0:17:09.35,0:17:14.18,Default,,0,0,0,,Paano ko ba 'to sasabihin?\NSobrang pangit mo sa personal.
+Dialogue: 0,0:17:14.90,0:17:16.28,Default,,0,0,0,,Anna ang pangalan mo.
+Dialogue: 0,0:17:16.77,0:17:19.31,Default,,0,0,0,,Nadiskubre ka ni Kento Tachibana.
+Dialogue: 0,0:17:20.60,0:17:21.56,Default,,0,0,0,,Siya ba 'to?
+Dialogue: 0,0:17:22.98,0:17:25.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:17:25.81,0:17:27.10,Default,,0,0,0,,Sandali.
+Dialogue: 0,0:17:27.85,0:17:28.85,Default,,0,0,0,,Ha?
+Dialogue: 0,0:17:28.94,0:17:30.44,Default,,0,0,0,,Naliligaw na ba tayo?
+Dialogue: 0,0:17:30.52,0:17:32.81,Default,,0,0,0,,Parang maze 'tong vent.
+Dialogue: 0,0:17:35.98,0:17:42.44,Default,,0,0,0,,{\i1}Anna.{\i0}
+Dialogue: 0,0:17:43.77,0:17:44.81,Default,,0,0,0,,{\i1}Anna?{\i0}
+Dialogue: 0,0:17:45.73,0:17:48.11,Default,,0,0,0,,Narinig ko siya! Doon banda.
+Dialogue: 0,0:17:48.19,0:17:49.48,Default,,0,0,0,,Nandoon si Anna!
+Dialogue: 0,0:17:49.98,0:17:51.19,Default,,0,0,0,,Paano mo nasabi?
+Dialogue: 0,0:17:51.69,0:17:54.48,Default,,0,0,0,,Naramdaman ko lang. Tara na, Ms. Kaede!
+Dialogue: 0,0:18:01.40,0:18:02.98,Default,,0,0,0,,Bakit ang tagal nila?
+Dialogue: 0,0:18:07.44,0:18:08.65,Default,,0,0,0,,Sorry, na-late kami.
+Dialogue: 0,0:18:09.85,0:18:11.52,Default,,0,0,0,,Igigi.
+Dialogue: 0,0:18:14.23,0:18:16.31,Default,,0,0,0,,May 18 taon na ang nakakalipas.
+Dialogue: 0,0:18:20.15,0:18:26.36,Default,,0,0,0,,Isang daemon na may kakayahang\Ngaya ng sa 'yo ang nakita sa isla.
+Dialogue: 0,0:18:26.44,0:18:30.27,Default,,0,0,0,,Pero mukhang di na nakontrol\Nang kakayahan ng daemon na 'yon,
+Dialogue: 0,0:18:30.35,0:18:33.02,Default,,0,0,0,,tapos biglang nawala ang isla.
+Dialogue: 0,0:18:33.81,0:18:40.02,Default,,0,0,0,,Dinala ng daemon ang isla\Nsa ibang dimensyon.
+Dialogue: 0,0:18:41.31,0:18:44.48,Default,,0,0,0,,Usap-usapang itinago ng daemon\Nang isla sa katawan niya.
+Dialogue: 0,0:18:45.56,0:18:47.48,Default,,0,0,0,,Isa kang banta sa mundong 'to.
+Dialogue: 0,0:18:48.06,0:18:51.39,Default,,0,0,0,,Ang butas papunta sa storage space mo
+Dialogue: 0,0:18:51.90,0:18:54.32,Default,,0,0,0,,ay siyang hangganan ng mundong 'to.
+Dialogue: 0,0:18:54.81,0:18:59.77,Default,,0,0,0,,Mawawala ang buong mundo\Nkung patuloy na lalaki ang butas na 'yon.
+Dialogue: 0,0:18:59.85,0:19:01.89,Default,,0,0,0,,Anna!
+Dialogue: 0,0:19:01.98,0:19:04.02,Default,,0,0,0,,Gusto mong makita si Kento?
+Dialogue: 0,0:19:04.10,0:19:07.48,Default,,0,0,0,,{\i1}Daemon ka lang,{\i0}\N{\i1}paanong may malasakit ka sa tao?{\i0}
+Dialogue: 0,0:19:07.94,0:19:09.32,Default,,0,0,0,,Di mo ba naiintindihan?
+Dialogue: 0,0:19:09.40,0:19:13.03,Default,,0,0,0,,Kamalasan lang\Nang ibibigay mo sa batang 'to.
+Dialogue: 0,0:19:21.40,0:19:23.86,Default,,0,0,0,,Nasa Lab D si Anna, tama?
+Dialogue: 0,0:19:23.94,0:19:24.77,Default,,0,0,0,,Oo.
+Dialogue: 0,0:19:29.85,0:19:33.85,Default,,0,0,0,,Ang ganda ng stromatolites\Nsa anggulong 'to.
+Dialogue: 0,0:19:33.94,0:19:36.98,Default,,0,0,0,,Hindi, mas maganda\Nsa anggulong 'to. O dito.
+Dialogue: 0,0:19:37.06,0:19:39.48,Default,,0,0,0,,Sobrang kintab nila.
+Dialogue: 0,0:19:39.56,0:19:42.85,Default,,0,0,0,,Korteng cone…
+Dialogue: 0,0:19:55.69,0:19:57.61,Default,,0,0,0,,Nakakatakot siya pero ang astig!
+Dialogue: 0,0:20:09.69,0:20:10.73,Default,,0,0,0,,Ano'ng sinabi mo?
+Dialogue: 0,0:20:14.10,0:20:16.85,Default,,0,0,0,,Ano'ng ginagawa mo?\NBaka may makakita sa 'yo.
+Dialogue: 0,0:20:17.40,0:20:20.65,Default,,0,0,0,,Ang sabi ng daemon na 'to,\Ngusto niyang makawala dito.
+Dialogue: 0,0:22:50.77,0:22:53.31,Default,,0,0,0,,Tagapagsalin ng Subtitle:\NLei Diane Dimaano
